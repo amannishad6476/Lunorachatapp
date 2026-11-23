@@ -16,7 +16,6 @@ Complete Android & Web app replicated faithfully from the 39-page PDF design scr
   - Time of birth (`11:25 pm`)
 - **Step 3/7: Birth Details - City & Privacy  
   - City of birth with search & autocomplete (`Gorakhpur`, `Luchnow `, `Delhi`, etc.)
-  - Private birth details security guarantee card
 - **Step 4/7: Relationship Status (Pages 4, 7, 28)*
   - 10 Status choices in a 3-column grid (`Single`, `Talking / Hanging out`, `Dating`, `Exclusive relationship`, `Situationship`, `Living together`, `Open / Poly`, `Engaged`, `Married`, `Separated / Divorced`)
 - **Step 5/7: Context / Life Bio**
