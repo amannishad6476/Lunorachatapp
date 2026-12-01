@@ -2,10 +2,6 @@
 
 Complete Android & Web app replicated faithfully from the 39-page PDF design screenshots for **Lunora (Social & Compatibility)**.
 
----
-
-## 📱 Features & Screen Breakdown (Mapped to PDF)
-
 ### 1. Onboarding Flow
 - **Step 1/7: About You (Page 2)*
   - Full Name input with user icon
