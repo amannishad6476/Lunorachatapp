@@ -71,17 +71,6 @@ Complete Android & Web app replicated faithfully from the 39-page PDF design scr
 ## 🚀 Running & Building
 
 ### 1. Run in Browser (Live Dev Server)
-The app is currently running live at:
-```bash
-http://localhost:5173/
-```
-To restart anytime:
-```bash
-npm run dev
-```
-
-### 2. Build Web Assets
-```bash
 npm run build
 ```
 
