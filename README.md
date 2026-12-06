@@ -36,8 +36,6 @@ Complete Android & Web app replicated faithfully from the 39-page PDF design scr
 
 #### Tab 2: People / Compatibility 
 - Action cards: `Mutual: Add connection` and `Private: Add custom profile`
-- Overlapping cosmic graphic: `? - Y - ?` (You and hidden connection)
-- `YOU'RE FLYING SOLO` banner
 - `Two ways to add someone` guide (Connections & Saved Profiles)
 - Real-time compatibility synastry list (e.g. Priya Sharma 92% Electric, Karan Mehta 84% Harmonic)
 
