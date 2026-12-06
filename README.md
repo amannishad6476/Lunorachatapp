@@ -15,7 +15,6 @@ Complete Android & Web app replicated faithfully from the 39-page PDF design scr
 - **Step 4/7: Relationship Status (Pages 4, 7, 28)*
   - 10 Status choices in a 3-column grid (`Single`, `Talking / Hanging out`, `Dating`, `Exclusive relationship`, `Situationship`, `Living together`, `Open / Poly`
 - **Step 5/7: Context / Life Bio**
-  - Interactive examples (Series B product manager, IIT Delhi BTech student)
 - **Step 6/7: What are you into?** *(Pages 10 – 19)*
   - Horizontal jump category tabs with counters (`Community (1)`, `Creative (1)`, `Food (1)`, etc.)
   - Over 13 categories with chips (Langar Seva, Chai, Campus Life, Studying, Trips, Cars, Basketball, Self Care, etc.)
