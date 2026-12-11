@@ -20,9 +20,7 @@ Complete Android & Web app replicated faithfully from the 39-page PDF design scr
   - Progress bar tracking `"X of 10 chosen"`, dynamic button `PICK X MORE ` ➔ `CONTINUE ✨`
 - **Step 7/7: Enable Notifications** *(Page 20)*
   - Notification benefits overview (Bumps, Connection requests, Daily reading)
-  - `SEE MY FIRST READING ✨` action button
-
----
+  - `SEE MY FIRST READING ✨` action butto
 
 ### 2. Main App (Three Tabs)
 
