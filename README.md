@@ -29,8 +29,7 @@ Complete Android & Web app replicated faithfully from the 39-page PDF design scr
 - **ASK LUNORA section**: Question prompt cards + refresh button + "Ask your own question" mic pill
 
 #### Tab 2: People / Compatibility 
-- Action cards: `Mutual: Add connection` and `Private: Add custom profile`
-- `Two ways to add someone` guide (Connections & Saved Profiles)
+- Action cards: `Mutual: Add connection` and `Private: Add custom profil
 - Real-time compatibility synastry list (e.g. Priya Sharma 92% Electric, Karan Mehta 84% Harmonic)
 
 #### Tab 3: Ask Lunora *(Pages 23–25, 39)*
