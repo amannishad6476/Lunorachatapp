@@ -72,8 +72,6 @@ npm run cap:sync
 npm run cap:android   # Opens project directly in Android Studio
 ```
 Or build APK directly with Gradle:
-```bash
-cd android
 .\gradlew.bat assembleDebug
 ```
 The APK will be generated at `android/app/build/outputs/apk/debug/app-debug.apk`.
