@@ -9,7 +9,6 @@ Complete Android & Web app replicated faithfully from the 39-page PDF design scr
   - Pronoun chips (`She/Her`, `He/Him`, `They/Them`, `+ Custom`, `Skip` with gold outline)
 - **Step 2/7: Birth Details - Date & Time(Page 3)*
   - Date of birth (`15 February 2007`), Age 18+ policy notice
-  - Time of birth (`11:25 pm`)
 - **Step 3/7: Birth Details - City & Privacy  
   - City of birth with search & autocomplete (`Gorakhpur`, `Luchnow `, `Delhi`, etc.)
   - 10 Status choices in a 3-column grid (`Single`, `Talking / Hanging out`, `Dating`, `Exclusive relationship`, `Situationship`, `Living together`, `Open / Poly`
