@@ -62,7 +62,6 @@ Complete Android & Web app replicated faithfully from the 39-page PDF design scr
 
 ### 1. Run in Browser (Live Dev Server)
 npm run build
-```
 
 ### 3. Build & Open in Android Studio
 The native Android project is generated in `./android`:
