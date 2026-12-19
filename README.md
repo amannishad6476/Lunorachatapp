@@ -32,7 +32,7 @@ Complete Android & Web app replicated faithfully from the 39-page PDF design scr
 - Real-time compatibility synastry list (e.g. Priya Sharma 92% Electric, Karan Mehta 84% Harmonic)
 
 #### Tab 3: Ask Lunora *(Pages 23–25, 39)*
-- Welcoming prompt: *"How can I help you today, there?"*
+- Welcoming prompt: *"How can I help you today, there?"
 - `TRY ASKING` interactive celestial questions
 - Live Astrological AI chat tuned to Aman's chart (Moon in Shatabhisha, Aquarius)
 - Mic voice input with simulated toast 
